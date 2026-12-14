@@ -1,19 +1,19 @@
 {
-    "version": "0.2.26",
+    "version": "0.2.27",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scaler-tech/toad/releases/download/v0.2.26/toad_v0.2.26_Windows_64bit.zip",
+            "url": "https://github.com/scaler-tech/toad/releases/download/v0.2.27/toad_v0.2.27_Windows_64bit.zip",
             "bin": [
                 "toad.exe"
             ],
-            "hash": "032a5f147ff2589bcfe879cd8c5b85f81b284a359ba861abf2f5b7767b99f240"
+            "hash": "679c4c4f07c0e4beb3e14cc0a439c71cbbd836d865d67aa463e54b6a320e9cc8"
         },
         "arm64": {
-            "url": "https://github.com/scaler-tech/toad/releases/download/v0.2.26/toad_v0.2.26_Windows_ARM64.zip",
+            "url": "https://github.com/scaler-tech/toad/releases/download/v0.2.27/toad_v0.2.27_Windows_ARM64.zip",
             "bin": [
                 "toad.exe"
             ],
-            "hash": "aba7b3ff7a33e10c31b8839defc17eb6e812f8debef07855bbc560c42d8d0862"
+            "hash": "ed2164328d961c81e3dd96bbe3b9a7efcdbb82b0d41b2ecccb65b32551d1392a"
         }
     },
     "homepage": "https://github.com/scaler-tech/toad",
